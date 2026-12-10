@@ -93,3 +93,7 @@ And finally run the docker image:
 ```bash
 docker run --rm --name letsencrypt -v ./letsencrypt/:/etc/letsencrypt --env-file env.list certbot-s3front
 ```
+
+## Updates
+
+`upstream-watch` checks PyPI every day for a newer certbot and bumps the `certbot==` pin with `.github/upstream-bump.sh`. It runs the build and `dgoss` test on a branch and opens a pull request with the result. Merging it, or a Dependabot PR for the Python base image, makes `upstream-tag` tag the merge commit `v<certbot version>-<N>` and start the release. Closing the PR does nothing.
