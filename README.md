@@ -96,4 +96,4 @@ docker run --rm --name letsencrypt -v ./letsencrypt/:/etc/letsencrypt --env-file
 
 ## Updates
 
-`upstream-watch` checks PyPI every day for a newer certbot and bumps the `certbot==` pin with `.github/upstream-bump.sh`. It runs the build and `dgoss` test on a branch and opens a pull request with the result. Merging it, or a Dependabot PR for the Python base image, makes `upstream-tag` tag the merge commit `v<certbot version>-<N>` and start the release. Closing the PR does nothing.
+Dependabot opens the pull requests: `pip` for the pins in `requirements.txt` (certbot is the image's version), `docker` for the Python base image. Their normal CI builds and runs `dgoss`. Merging one makes `upstream-tag` tag the merge commit `v<certbot version>-<N>` and start the release. Closing the PR does nothing.

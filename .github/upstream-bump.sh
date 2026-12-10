@@ -2,8 +2,8 @@
 # Bring certbot in this repo to the latest PyPI release, in place.
 #
 # The image follows certbot: the `certbot==` pin in requirements.txt is its
-# version. The other pins stay as they are. Called by the upstream-watch workflow
-# (visibilityspots/github-workflows) from the repo root; prints the version.
+# version. Dependabot (pip) opens the bump PRs; upstream-tag.yml only calls
+# `--current` to name the tag. Running it by hand bumps certbot alone.
 #
 #   .github/upstream-bump.sh             latest certbot
 #   .github/upstream-bump.sh 5.9.0       a given release (workflow test runs)

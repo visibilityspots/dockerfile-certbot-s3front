@@ -5,6 +5,11 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
+  # requirements.txt pins; certbot is the image's version, upstream-tag tags its merge
+  - package-ecosystem: "pip"
+    directory: "/"
+    schedule:
+      interval: "weekly"
   # Check for docker image updates
   - package-ecosystem: "docker"
     directory: "/"
