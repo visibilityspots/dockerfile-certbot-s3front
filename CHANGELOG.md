@@ -4,6 +4,15 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [v5.11.0-1] - 2026-12-10
+### :construction_worker: Build System
+- [`51ee712`](https://github.com/visibilityspots/dockerfile-certbot-s3front/commit/51ee712a0be61c126db608c53dd88b30936285fd) - **dependabot**: ignore python pre-release tags *(commit by [@visibilityspots](https://github.com/visibilityspots))*
+- [`b45fd79`](https://github.com/visibilityspots/dockerfile-certbot-s3front/commit/b45fd795015ab306d51ee98daa3eb837daf0dffc) - open a tested PR for each new upstream version *(commit by [@visibilityspots](https://github.com/visibilityspots))*
+- [`0cfa0c0`](https://github.com/visibilityspots/dockerfile-certbot-s3front/commit/0cfa0c0082927c68708265226fdb3c6909ac5af9) - **deps**: bump certbot to 5.11.0 *(commit by [@github-actions[bot]](https://github.com/apps/github-actions))*
+- [`1cf09a6`](https://github.com/visibilityspots/dockerfile-certbot-s3front/commit/1cf09a68cff43343dcfd591f9ba46330a8a6eb7f) - Dependabot pip opens the certbot bumps *(commit by [@visibilityspots](https://github.com/visibilityspots))*
+- [`01c0bba`](https://github.com/visibilityspots/dockerfile-certbot-s3front/commit/01c0bba782ad37679ff5c3a95c1003d14290da93) - pass the version Argus saw to upstream-watch *(commit by [@visibilityspots](https://github.com/visibilityspots))*
+
+
 ## [v5.8.0] - 2026-09-22
 ### :bug: Bug Fixes
 - [`2c84fce`](https://github.com/visibilityspots/dockerfile-certbot-s3front/commit/2c84fce61df8ff20f361bef74eef8e3f6b502b7d) - **requirements**: bump urllib3 and setuptools to patched versions *(commit by [@visibilityspots](https://github.com/visibilityspots))*
@@ -84,3 +93,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 [v5.0.0]: https://github.com/visibilityspots/dockerfile-certbot-s3front/compare/v4.1.0...v5.0.0
 [v5.1.0]: https://github.com/visibilityspots/dockerfile-certbot-s3front/compare/v5.0.0...v5.1.0
 [v5.8.0]: https://github.com/visibilityspots/dockerfile-certbot-s3front/compare/v5.1.0...v5.8.0
+[v5.11.0-1]: https://github.com/visibilityspots/dockerfile-certbot-s3front/compare/v5.10.0...v5.11.0-1
