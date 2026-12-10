@@ -10,6 +10,11 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
+    # one PR a week for all pins: every merge is a release (boto3 alone ships
+    # almost daily)
+    groups:
+      pip:
+        patterns: ["*"]
   # Check for docker image updates
   - package-ecosystem: "docker"
     directory: "/"
