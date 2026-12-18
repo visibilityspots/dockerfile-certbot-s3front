@@ -4,6 +4,11 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [v5.12.1-1] - 2026-12-18
+### :construction_worker: Build System
+- [`8b6d42f`](https://github.com/visibilityspots/dockerfile-certbot-s3front/commit/8b6d42fc509749fa5476efb076efdf59d38a93ba) - **deps**: bump certbot to 5.12.1 *(PR [#24](https://github.com/visibilityspots/dockerfile-certbot-s3front/pull/24) by [@visibilityspots](https://github.com/visibilityspots))*
+
+
 ## [v5.11.0-3] - 2026-12-18
 ### :wrench: Chores
 - [`77a89d8`](https://github.com/visibilityspots/dockerfile-certbot-s3front/commit/77a89d8f890975c2982de7488f6a48d6cd8ee24e) - **deps**: bump boto3 from 1.44.19 to 1.44.23 in the pip group *(PR [#23](https://github.com/visibilityspots/dockerfile-certbot-s3front/pull/23) by [@dependabot[bot]](https://github.com/apps/dependabot))*
@@ -106,3 +111,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 [v5.11.0-1]: https://github.com/visibilityspots/dockerfile-certbot-s3front/compare/v5.10.0...v5.11.0-1
 [v5.11.0-2]: https://github.com/visibilityspots/dockerfile-certbot-s3front/compare/v5.11.0-1...v5.11.0-2
 [v5.11.0-3]: https://github.com/visibilityspots/dockerfile-certbot-s3front/compare/v5.11.0-2...v5.11.0-3
+[v5.12.1-1]: https://github.com/visibilityspots/dockerfile-certbot-s3front/compare/v5.11.0-3...v5.12.1-1
