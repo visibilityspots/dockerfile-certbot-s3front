@@ -1,3 +1,13 @@
+# Certbot S3/CloudFront
+
+[![trivy](https://github.com/visibilityspots/dockerfile-certbot-s3front/actions/workflows/trivy.yml/badge.svg)](https://github.com/visibilityspots/dockerfile-certbot-s3front/actions/workflows/trivy.yml)
+[![docker-hub-description](https://github.com/visibilityspots/dockerfile-certbot-s3front/actions/workflows/docker-hub-description.yml/badge.svg)](https://github.com/visibilityspots/dockerfile-certbot-s3front/actions/workflows/docker-hub-description.yml)
+[![build status](https://github.com/visibilityspots/dockerfile-certbot-s3front/actions/workflows/main.yml/badge.svg)](https://github.com/visibilityspots/dockerfile-certbot-s3front/actions/workflows/main.yml)
+[![gitHub release](https://img.shields.io/github/v/release/visibilityspots/dockerfile-certbot-s3front)](https://github.com/visibilityspots/dockerfile-certbot-s3front/releases)
+[![docker image size](https://img.shields.io/docker/image-size/visibilityspots/certbot-s3front/latest)](https://hub.docker.com/r/visibilityspots/certbot-s3front)
+[![docker pulls](https://img.shields.io/docker/pulls/visibilityspots/certbot-s3front.svg)](https://hub.docker.com/r/visibilityspots/certbot-s3front/)
+[![license](https://img.shields.io/badge/license-MIT-blue.svg)](https://opensource.org/licenses/MIT)
+
 ## S3/CloudFront plugin for [Certbot](https://certbot.eff.org/) client
 
 Use the certbot client to generate and install a certificate to be used with
