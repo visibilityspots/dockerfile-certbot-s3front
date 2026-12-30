@@ -1,4 +1,4 @@
-boto3==1.45.5
+boto3==1.45.8
 certbot==5.12.1
 setuptools==84.2.1
 urllib3==2.8.1
